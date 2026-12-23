@@ -22,7 +22,7 @@
 		"@navikt/navno-server": "1.0.0",
 		"@prometheus-io/client": "0.16.1",
 		"croner": "11.0.1",
-		"hono": "4.13.18",
+		"hono": "4.13.26",
 		"ufo": "1.6.4",
 		"zod": "4.6.7"
 	},
